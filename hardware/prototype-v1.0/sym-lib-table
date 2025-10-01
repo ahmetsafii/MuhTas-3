@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "MuhTas3_v1.0-altium-import")(type "KiCad")(uri "${KIPRJMOD}/MuhTas3_v1.0-altium-import.kicad_sym")(options "")(descr ""))
+)
