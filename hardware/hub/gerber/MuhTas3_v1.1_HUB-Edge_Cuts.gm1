@@ -1,11 +1,11 @@
-G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,9.0.4*
-G04 #@! TF.CreationDate,2025-10-09T22:40:14+03:00*
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,9.0.8*
+G04 #@! TF.CreationDate,2026-04-09T14:10:24+03:00*
 G04 #@! TF.ProjectId,MuhTas3_v1.1_HUB,4d756854-6173-4335-9f76-312e315f4855,rev?*
 G04 #@! TF.SameCoordinates,Original*
 G04 #@! TF.FileFunction,Profile,NP*
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 9.0.4) date 2025-10-09 22:40:14*
+G04 Created by KiCad (PCBNEW 9.0.8) date 2026-04-09 14:10:24*
 %MOMM*%
 %LPD*%
 G01*
@@ -15,9 +15,9 @@ G04 #@! TA.AperFunction,Profile*
 G04 #@! TD*
 G04 APERTURE END LIST*
 D10*
-X52107500Y-26040000D02*
-X105622500Y-26040000D01*
+X32017500Y-23760000D02*
+X105622500Y-23760000D01*
 X105622500Y-61410000D01*
-X52107500Y-61410000D01*
-X52107500Y-26040000D01*
+X32017500Y-61410000D01*
+X32017500Y-23760000D01*
 M02*
