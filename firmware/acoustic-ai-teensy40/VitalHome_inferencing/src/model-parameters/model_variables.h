@@ -46,7 +46,7 @@
 #include "edge-impulse-sdk/classifier/inferencing_engines/engines.h"
 #include "edge-impulse-sdk/classifier/postprocessing/ei_postprocessing_common.h"
 
-const char* ei_classifier_inferencing_categories_971358_1[] = { "baby_cry", "background", "drill", "glass break", "gunshot" };
+const char* ei_classifier_inferencing_categories_971358_1[] = { "baby_cry", "background", "drill", "footstep", "gunshot" };
 
 ei_dsp_named_axis_t ei_dsp_config_971358_2_named_axes[] = {
     { .name = "Signal", .axis = 0 }
@@ -63,7 +63,7 @@ ei_dsp_config_mfe_t ei_dsp_config_971358_2 = {
     0.02f, // float frame_length
     0.01f, // float frame_stride
     32, // int num_filters
-    512, // int fft_length
+    1024, // int fft_length
     0, // int low_frequency
     0, // int high_frequency
     101, // int win_size
@@ -149,17 +149,17 @@ const ei_impulse_t impulse_971358_1 = {
     .project_name = "VitalHome",
     .impulse_id = 1,
     .impulse_name = "Impulse #1",
-    .deploy_version = 3,
+    .deploy_version = 4,
 
     .nn_input_frame_size = 3168,
-    .raw_sample_count = 16000,
+    .raw_sample_count = 44100,
     .raw_samples_per_frame = 1,
-    .dsp_input_frame_size = 16000 * 1,
+    .dsp_input_frame_size = 44100 * 1,
     .input_width = 0,
     .input_height = 0,
     .input_frames = 0,
-    .interval_ms = 0.0625,
-    .frequency = 16000,
+    .interval_ms = 0.022675736961451247,
+    .frequency = 44100,
 
     .dsp_blocks_size = ei_dsp_blocks_971358_1_size,
     .dsp_blocks = ei_dsp_blocks_971358_1,
@@ -176,7 +176,7 @@ const ei_impulse_t impulse_971358_1 = {
 
     .sensor = EI_CLASSIFIER_SENSOR_MICROPHONE,
     .fusion_string = "audio",
-    .slice_size = (16000/4),
+    .slice_size = (44100/4),
     .slices_per_model_window = 4,
 
     .has_anomaly = EI_ANOMALY_TYPE_UNKNOWN,
