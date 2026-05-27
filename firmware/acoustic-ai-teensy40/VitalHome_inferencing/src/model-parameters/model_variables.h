@@ -46,7 +46,7 @@
 #include "edge-impulse-sdk/classifier/inferencing_engines/engines.h"
 #include "edge-impulse-sdk/classifier/postprocessing/ei_postprocessing_common.h"
 
-const char* ei_classifier_inferencing_categories_971358_1[] = { "baby_cry", "background", "drill", "footstep", "gunshot" };
+const char* ei_classifier_inferencing_categories_971358_1[] = { "baby_cry", "background", "drill", "footstep", "glass_break", "gunshot" };
 
 ei_dsp_named_axis_t ei_dsp_config_971358_2_named_axes[] = {
     { .name = "Signal", .axis = 0 }
@@ -149,7 +149,7 @@ const ei_impulse_t impulse_971358_1 = {
     .project_name = "VitalHome",
     .impulse_id = 1,
     .impulse_name = "Impulse #1",
-    .deploy_version = 4,
+    .deploy_version = 5,
 
     .nn_input_frame_size = 3168,
     .raw_sample_count = 44100,
@@ -180,7 +180,7 @@ const ei_impulse_t impulse_971358_1 = {
     .slices_per_model_window = 4,
 
     .has_anomaly = EI_ANOMALY_TYPE_UNKNOWN,
-    .label_count = 5,
+    .label_count = 6,
     .categories = ei_classifier_inferencing_categories_971358_1,
     .results_type = EI_CLASSIFIER_TYPE_CLASSIFICATION,
     .freeform_outputs_size = freeform_outputs_971358_1_size,
