@@ -1,3 +1,4 @@
+#include "i2c_peripherals.h"
 #include "hdc1080.h"
 #include "esp_log.h"
 #include "freertos/FreeRTOS.h"

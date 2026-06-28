@@ -1,22 +1,22 @@
-#ifndef BLE_H_
-#define BLE_H_
-
-#include <stdint.h>
-#include <stdbool.h>
-
-// --- Definitions for the Relay Server ---
-// We match these to the server's definitions
-#define TARGET_RELAY_SERVER_NAME    "ESP_RELAY_SERVER"
-#define RELAY_SERVICE_UUID          0x1234  // GATTS_SERVICE_UUID_TEST_A
-#define RELAY_CHAR_UUID             0x5678  // GATTS_CHAR_UUID_COMMAND
-#define RELAY_AUTH_CHAR_UUID        0x5679  // GATTS_CHAR_UUID_AUTH
-// Company ID for your Zephyr beacon (from your previous code)
-#define ZEPHYR_COMPANY_ID 0xFFFF 
-// The exact PDU size of your beacon's manufacturer data
-#define ZEPHYR_PDU_SIZE 27
-/**
- * @brief Initializes the entire BLE client stack.
+/*
+ * ble.h
  */
-void ble_client_init(void);
+#ifndef MAIN_BLE_H_
+#define MAIN_BLE_H_
 
-#endif // BLE_H_
+#include <stdbool.h>
+#include <stdint.h>
+
+// Initialize BLE (GAP, GATTS for Server, GATTC for Client)
+void ble_app_init(void);
+
+// Pass the loaded Secret Key from main.c to the BLE module
+void ble_set_secret_key(const char* key);
+
+void ble_connect_and_send(uint8_t *mac_addr, bool is_pairing, uint8_t *data);
+
+// Forget a relay: remove it from the hub's NVS whitelist and (best-effort)
+// connect over BLE to switch it OFF. Called when a relay is deleted server-side.
+void ble_forget_relay(uint8_t *mac_addr);
+
+#endif /* MAIN_BLE_H_ */
