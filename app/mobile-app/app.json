@@ -1,0 +1,88 @@
+{
+  "expo": {
+    "name": "VitalHome",
+    "slug": "vitalhome",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "vitalhome",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.ahmetsafi.vitalhome",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "Allow VitalHome to search for and connect to nearby devices.",
+        "NSBluetoothPeripheralUsageDescription": "Allow VitalHome to connect to peripherals."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A1626",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "navigationBar": {
+        "backgroundColor": "#121121",
+        "barStyle": "light"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "googleServicesFile": "./google-services.json",
+      "package": "com.ahmetsafi.vitalhome"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0A1626",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 320,
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.com.yourname.muhtas",
+          "enableGooglePay": true
+        }
+      ],
+      [
+        "react-native-ble-manager",
+        {
+          "isBleRequired": true,
+          "neverForLocation": false,
+          "companionDeviceEnabled": false,
+          "bluetoothAlwaysPermission": "Allow VitalHome to search for and connect to nearby devices.",
+          "bluetoothPeripheralPermission": "Allow VitalHome to connect to peripherals."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/alarm.wav"
+          ]
+        }
+      ],
+      "@react-native-google-signin/google-signin",
+      "expo-secure-store",
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
