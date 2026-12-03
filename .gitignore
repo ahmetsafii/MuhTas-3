@@ -1,0 +1,29 @@
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# ESP-IDF / Zephyr
+build/
+build_*/
+sdkconfig.old
+managed_components/
+
+# KiCad
+*-backups/
+fp-info-cache
+*.lck
+_autosave-*
+\#auto_saved_files\#
+*.kicad_sch-bak
+
+# Node / Expo
+node_modules/
+dist/
+.expo/
+
+# Secrets
+.env
+.env.*
+google-services.json
+GoogleService-Info.plist
